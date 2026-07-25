@@ -1,0 +1,11 @@
+backend/.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+backend/.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+archive.zip
