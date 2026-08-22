@@ -4,3 +4,6 @@ backend/__pycache__/
 *.pyo
 *.pyd
 archive.zip
+.env
+__pycache__/
+*.pyc
